@@ -1,0 +1,2 @@
+location,user_id,arrival_hour,day_of_week,is_weekend,user_previous_energy,user_rolling_mean_5,charging_power,battery_capacity,first_hour_energy_charged,first_hour_soc_from,first_hour_soc_to
+TRO_R,TRO_R_UT7-3,1,6,1,9.33,6.853999999999999,3.706446,11.968,2.3474158,35.9558823529412,53.2162926470588

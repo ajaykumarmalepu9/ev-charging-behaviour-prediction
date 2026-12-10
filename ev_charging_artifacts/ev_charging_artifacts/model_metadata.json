@@ -1,0 +1,62 @@
+{
+    "best_model_name": "CatBoost",
+    "target_column": "energy_session",
+    "feature_columns": [
+        "location",
+        "user_id",
+        "arrival_hour",
+        "day_of_week",
+        "is_weekend",
+        "user_previous_energy",
+        "user_rolling_mean_5",
+        "charging_power",
+        "battery_capacity",
+        "first_hour_energy_charged",
+        "first_hour_soc_from",
+        "first_hour_soc_to"
+    ],
+    "categorical_features": [
+        "location",
+        "user_id"
+    ],
+    "numeric_features": [
+        "arrival_hour",
+        "day_of_week",
+        "is_weekend",
+        "user_previous_energy",
+        "user_rolling_mean_5",
+        "charging_power",
+        "battery_capacity",
+        "first_hour_energy_charged",
+        "first_hour_soc_from",
+        "first_hour_soc_to"
+    ],
+    "random_state": 42,
+    "train_test_split": "Chronological 80/20",
+    "validation_split": "Chronological validation within training period",
+    "dataset3_predictors_used": false,
+    "dataset4_predictors_used": true,
+    "dataset4_prediction_timing": "After the first hourly observation becomes available",
+    "catboost_validation_parameters": {
+        "iterations": 900,
+        "depth": 7,
+        "learning_rate": 0.03
+    },
+    "metrics": {
+        "XGBoost": {
+            "MAE": 0.37403836846351624,
+            "RMSE": 0.6800544449804478,
+            "R2": 0.9968501329421997
+        },
+        "LightGBM": {
+            "MAE": 0.35424301228505317,
+            "RMSE": 0.6768259400696621,
+            "R2": 0.9968799714633875
+        },
+        "CatBoost": {
+            "MAE": 0.24803393795952866,
+            "RMSE": 0.5049885500160087,
+            "R2": 0.9982631287029905
+        }
+    }
+}
